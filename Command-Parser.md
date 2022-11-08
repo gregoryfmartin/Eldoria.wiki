@@ -1,0 +1,41 @@
+# Command Parser Grammar
+
+For a variety of reasons, the grammar of the Command Parser in this game is highly simplified. Some of the more crucial reasons are highlighted below:
+
+* Scope. This game isn't intended to be incredibly large and complex, so the grammar doesn't need to be expanded upon too deeply.
+* Simplicity. A simple grammar is easy to learn for users and has the added benefit of being easily scalable should the desire arise.
+* Technical. The space allotted for typing commands in is only eighteen (18) Buffer Cells in width. This doesn't leave a lot of room for complex phrase structures.
+
+# Lexical Structure of Command Phrases
+
+The Lexical Structure of a valid Command Phrase is as follows:
+
+`[Verb] ([Object])`
+
+The Command Parser has the responsibility of validating that any Command Phrase the user enters adheres to this schema. The following properties are true about a Command Phrase with regard to its Lexical Structure:
+
+* At a minimum, the leading Verb is required. An Object is optional; more on this will be covered in the next property.
+* The Object has a relationship with the Verb in the sense that select Object Specifiers are only valid with select Verb Specifiers. For example, the Command Phrase "move north" represents a valid Object Specifier relationship with a Verb Specifier. Conversely, the Command Phrase "take north" represents an invalid Object Specifier relationship with a Verb Specifier.
+
+These properties allow the Command Phrases to remain as close to natural language utterances in English.
+
+# Command Phrase Execution Validity and Scope
+
+Command Phrase Execution Validity is in part a function of the Command Phrase Execution Scope. Command Phrase Execution Scope is in part determined by the following factors:
+
+* The player's current coordinates on the current map. This aspect considers Tile Map Properties of both the current map tile and adjacent ones. For example, movement into an adjacent map tile may be disallowed from an easterly direction but allowed from either a north, south, or west one. If the player is on a map tile that's adjacent to such a tile and the player enters the Command Phrase "move east," this would constitute an invalid Command Phrase since it's outside the Command Phrase Execution Scope as dictated by the heuristics.
+
+# Parser Responses
+
+Responses from the parser are printed in two areas in the game play area: the Command Window in the Command History Tracker and in the Game Messages Window.
+
+## Command History Tracker
+
+Composing the four Buffer Cell Rows above the visual Divider Line in the Command Window is the Command History Tracker. Command Phrases that the user types into the Input Area will be stored here. The Command History Tracker will only keep the four most recent Command Phrases regardless of their validity. Command Phrases enter the Command History Tracker from the bottom and exit from the top.
+
+The Command History Tracker will color entered Command Phrases based on their validity according to the Command Parser. If the Command Parser determines that an entered Command Phrase is valid, it will first insert the Command Phrase into the Command History Tracker with a green color and then act on the phrase. Conversely, if the Command Parser determines that an entered Command Phrase is invalid, it will first insert the Command Phrase into the Command History Tracker with a red color, then issue a message to the Game Messages Window to print an Invalid Command Phrase message, appending to it the Command Phrase the user entered.
+
+# Valid Specifiers
+
+This section details a list of valid specifiers. Verb Specifiers are listed first, followed by a list of valid Object Specifiers. These lists lack consideration for Verb-Object relationships as they pertain to composing valid Command Phrases. A second listing will provide Verb-Object permutations that constitute valid Command Phrases.
+
