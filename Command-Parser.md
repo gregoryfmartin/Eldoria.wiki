@@ -39,3 +39,18 @@ The Command History Tracker will color entered Command Phrases based on their va
 
 This section details a list of valid specifiers. Verb Specifiers are listed first, followed by a list of valid Object Specifiers. These lists lack consideration for Verb-Object relationships as they pertain to composing valid Command Phrases. A second listing will provide Verb-Object permutations that constitute valid Command Phrases.
 
+Note also that the Command Parser permits abbreviations most of these specifiers. For specifiers that support abbreviations, it will be called out in paratheses next to the specifier. Note also that specifiers, when input into the Command Parser, are case insensitive.
+
+## Verb Specifiers
+
+* Move (m)
+* Climb (cl)
+* Enter (en)
+* Exit (ex)
+* Look (l)
+* Examine (exa)
+* Get (g)
+* Take (t)
+* Drop (d)
+* Inventory (i)
+* Use (u)
