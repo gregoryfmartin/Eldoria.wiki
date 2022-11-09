@@ -54,3 +54,26 @@ Note also that the Command Parser permits abbreviations most of these specifiers
 * Drop (d)
 * Inventory (i)
 * Use (u)
+* Equip (eq)
+
+Note that the verbs Get and Take are synonymous with each other and exist for convenience.
+
+## Object Specifiers
+
+Note that there are far more Object Specifiers than there are Verb Specifiers, and that as of the time of writing, effective abbreviations for Object Specifiers don't exist simply because of the lexical complexity of doing so.
+
+* North
+* South
+* East
+* West
+* Tree
+* Ladder
+* Rope
+* Wall
+* Stairs
+* Up
+* Down
+* Left
+* Right
+* Here
+* 
