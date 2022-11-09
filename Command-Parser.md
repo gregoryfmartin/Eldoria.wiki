@@ -55,6 +55,7 @@ Note also that the Command Parser permits abbreviations most of these specifiers
 * Inventory (i)
 * Use (u)
 * Equip (eq)
+* Open (o)
 
 Note that the verbs Get and Take are synonymous with each other and exist for convenience.
 
