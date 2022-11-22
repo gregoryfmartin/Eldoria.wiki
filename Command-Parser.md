@@ -10,12 +10,12 @@ For a variety of reasons, the grammar of the Command Parser in this game is high
 
 The Lexical Structure of a valid Command Phrase is as follows:
 
-`[Verb] ([Object])`
+`[Verb Phrase] ([Object])`
 
 The Command Parser has the responsibility of validating that any Command Phrase the user enters adheres to this schema. The following properties are true about a Command Phrase with regard to its Lexical Structure:
 
-* At a minimum, the leading Verb is required. An Object is optional; more on this will be covered in the next property.
-* The Object has a relationship with the Verb in the sense that select Object Specifiers are only valid with select Verb Specifiers. For example, the Command Phrase "move north" represents a valid Object Specifier relationship with a Verb Specifier. Conversely, the Command Phrase "take north" represents an invalid Object Specifier relationship with a Verb Specifier.
+* At a minimum, the leading Verb Phrase is required. An Object is optional; more on this will be covered in the next property.
+* The Object has a relationship with the Verb Phrase in the sense that select Object Specifiers are only valid with select Verb Phrase Specifiers. For example, the Command Phrase "move north" represents a valid Object Specifier relationship with a Verb Phrase Specifier. Conversely, the Command Phrase "take north" represents an invalid Object Specifier relationship with a Verb Phrase Specifier.
 
 These properties allow the Command Phrases to remain as close to natural language utterances in English.
 
@@ -37,11 +37,11 @@ The Command History Tracker will color entered Command Phrases based on their va
 
 # Valid Specifiers
 
-This section details a list of valid specifiers. Verb Specifiers are listed first, followed by a list of valid Object Specifiers. These lists lack consideration for Verb-Object relationships as they pertain to composing valid Command Phrases. A second listing will provide Verb-Object permutations that constitute valid Command Phrases.
+This section details a list of valid specifiers. Verb Phrase Specifiers are listed first, followed by a list of valid Object Specifiers. These lists lack consideration for Verb-Object relationships as they pertain to composing valid Command Phrases. A second listing will provide Verb-Object permutations that constitute valid Command Phrases.
 
 Note also that the Command Parser permits abbreviations most of these specifiers. For specifiers that support abbreviations, it will be called out in paratheses next to the specifier. Note also that specifiers, when input into the Command Parser, are case insensitive.
 
-## Verb Specifiers
+## Verb Phrase Specifiers
 
 * Move (m)
 * Climb (cl)
