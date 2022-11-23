@@ -35,6 +35,10 @@ Composing the four Buffer Cell Rows above the visual Divider Line in the Command
 
 The Command History Tracker will color entered Command Phrases based on their validity according to the Command Parser. If the Command Parser determines that an entered Command Phrase is valid, it will first insert the Command Phrase into the Command History Tracker with a green color and then act on the phrase. Conversely, if the Command Parser determines that an entered Command Phrase is invalid, it will first insert the Command Phrase into the Command History Tracker with a red color, then issue a message to the Game Messages Window to print an Invalid Command Phrase message, appending to it the Command Phrase the user entered.
 
+# Verb Phrase-to-Object Validity
+
+Not covered within the scope of this document, but worth mentioning all the same, is how an Object determines if a Verb Phrase executed against it is valid. This is covered in more detail when discussing Objects, but the key to take away here is how the previous statement is worded. The Objects themselves will ingest a Verb Phrase and determine if it's valid or not.
+
 # Valid Specifiers
 
 This section details a list of valid specifiers. Verb Phrase Specifiers are listed first, followed by a list of valid Object Specifiers. These lists lack consideration for Verb-Object relationships as they pertain to composing valid Command Phrases. A second listing will provide Verb-Object permutations that constitute valid Command Phrases.
@@ -63,33 +67,37 @@ Note that the verbs Get and Take are synonymous with each other and exist for co
 
 Note that there are far more Object Specifiers than there are Verb Specifiers, and that as of the time of writing, effective abbreviations for Object Specifiers don't exist simply because of the lexical complexity of doing so.
 
-* North
-* South
-* East
-* West
 * Tree
 * Ladder
 * Rope
 * Wall
 * Stairs
-* Up
-* Down
-* Left
-* Right
-* Here
+* Pole
+* Door
+* Chest
+* Box
+* Crate
+* Desk
+* Drawer
+* Mirror
+* Table
+* Lamp
+* Curtain
+* Blinds
+* Window
 
 ## Valid Phrase Permutations
 
 These general guidelines specify valid Phrase Permutations that could be used for the Command Parser. The benefit of changing over to this structure is that second-order Verbs can be namespaced, effectively allowing for further abbreviations.
 
 * Move (m)
-*> North (n)
-*> South (s)
-*> East (e)
-*> West (w)
+    * North (n)
+    * South (s)
+    * East (e)
+    * West (w)
 * Climb (cl)
-*> Up (u) [Object] (Environment Object on Tile)
-*> Down (d) [Object] (Environment Object on Tile)
+    * Up (u) [Object] (Environment Object on Tile)
+    * Down (d) [Object] (Environment Object on Tile)
 * Enter (en) [Object] (Environment Object on Tile)
 * Exit (ex)
 * Look (l)
