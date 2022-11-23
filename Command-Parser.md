@@ -24,6 +24,9 @@ These properties allow the Command Phrases to remain as close to natural languag
 Command Phrase Execution Validity is in part a function of the Command Phrase Execution Scope. Command Phrase Execution Scope is in part determined by the following factors:
 
 * The player's current coordinates on the current map. This aspect considers Tile Map Properties of both the current map tile and adjacent ones. For example, movement into an adjacent map tile may be disallowed from an easterly direction but allowed from either a north, south, or west one. If the player is on a map tile that's adjacent to such a tile and the player enters the Command Phrase "move east," this would constitute an invalid Command Phrase since it's outside the Command Phrase Execution Scope as dictated by the heuristics.
+* The Object declared in the Command Phrase. Although this function isn't covered in this document for scope reasons, an Object has the final say if a Verb Phrase is valid to execute against it and consequently to execute it if it is.
+
+This ultimately leads to speak of Verb Phrase Targets. These are either explicit (declaring an Object in the Command Phrase; this Object is the Verb Phrase Target) or implicit (Command Phrases that lack an Object Specifier imply their target to be the World Tile that the Player is in).
 
 # Parser Responses
 
@@ -34,10 +37,6 @@ Responses from the parser are printed in two areas in the game play area: the Co
 Composing the four Buffer Cell Rows above the visual Divider Line in the Command Window is the Command History Tracker. Command Phrases that the user types into the Input Area will be stored here. The Command History Tracker will only keep the four most recent Command Phrases regardless of their validity. Command Phrases enter the Command History Tracker from the bottom and exit from the top.
 
 The Command History Tracker will color entered Command Phrases based on their validity according to the Command Parser. If the Command Parser determines that an entered Command Phrase is valid, it will first insert the Command Phrase into the Command History Tracker with a green color and then act on the phrase. Conversely, if the Command Parser determines that an entered Command Phrase is invalid, it will first insert the Command Phrase into the Command History Tracker with a red color, then issue a message to the Game Messages Window to print an Invalid Command Phrase message, appending to it the Command Phrase the user entered.
-
-# Verb Phrase-to-Object Validity
-
-Not covered within the scope of this document, but worth mentioning all the same, is how an Object determines if a Verb Phrase executed against it is valid. This is covered in more detail when discussing Objects, but the key to take away here is how the previous statement is worded. The Objects themselves will ingest a Verb Phrase and determine if it's valid or not.
 
 # Valid Specifiers
 
