@@ -26,6 +26,7 @@ Because there are a lot of factors that can be considered with modern terminal p
 * If installed, the Font should be set to Cascadia Code. Any monospaced font should work well. Alternative fonts that have been tested are Ubuntu Mono, IBM Plex Mono, and Fira Code.
 * Font Size should be set to 12
 * Transparency effects can have an impact on the colors, but in general are safe to use.
+* Note that audio functionality - at this point - may not work since the calls leverage the system speaker through the System.Beep API.
 
 ## MacOS
 
@@ -34,6 +35,7 @@ Because there are a lot of factors that can be considered with modern terminal p
 * If installed, the Font should be set to Cascadia Code. Any monospaced font should work well. Alternative fonts that have been tested are Monaco.
 * Font Size should be set to 12
 * Transparency effects can have an impact on the colors, but in general are safe to use.
+* Note that audio functionality - at this point - may not work since the calls leverage the system speaker through the System.Beep API.
 
 # Starting the Game
 
