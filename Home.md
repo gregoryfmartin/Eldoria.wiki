@@ -21,21 +21,23 @@ Because there are a lot of factors that can be considered with modern terminal p
 
 ## Linux
 
+**NOTE: Audio functionality - at this point - may not work since the calls leverage the system speaker through the System.Beep API.**
+
 * This program has been tested on GNOME Terminal and Konsole
 * Color Scheme should be set to Tango Dark
 * If installed, the Font should be set to Cascadia Code. Any monospaced font should work well. Alternative fonts that have been tested are Ubuntu Mono, IBM Plex Mono, and Fira Code.
 * Font Size should be set to 12
 * Transparency effects can have an impact on the colors, but in general are safe to use.
-* Note that audio functionality - at this point - may not work since the calls leverage the system speaker through the System.Beep API.
 
 ## MacOS
+
+**NOTE: Audio functionality - at this point - may not work since the calls leverage the system speaker through the System.Beep API.**
 
 * This program has been tested on Apple Terminal
 * Color Scheme should be set to Pro
 * If installed, the Font should be set to Cascadia Code. Any monospaced font should work well. Alternative fonts that have been tested are Monaco.
 * Font Size should be set to 12
 * Transparency effects can have an impact on the colors, but in general are safe to use.
-* Note that audio functionality - at this point - may not work since the calls leverage the system speaker through the System.Beep API.
 
 # Starting the Game
 
