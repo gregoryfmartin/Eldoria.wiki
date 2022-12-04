@@ -120,7 +120,7 @@ Although at the time of writing modes haven't yet been implemented or enforced, 
 * Because of how the Command Window is structured, the total number of characters that can be input needs to be restricted to the width of the Command Window - 2. This constraint means that the Read-Host cmdlet isn't an option. Read-GfmUserCommandInput leverages the ReadKey function from the RawUI class to get an individual character input from the user and react to it. This function is pretty well documented in terms of the algorithm and the concessions that were necessary to make when not using Read-Host (i.e. the Backspace key doesn't work correctly when Read-Host isn't being used).
 * Qualifying key presses are recorded into a script variable UiCommandWindowCmdActual. This variable is used by the parser to hold the Command Phrase that the user has input regardless of its validity (the parser will make this decision, this function doesn't).
     * If the phrase the user provides exceeds the allowable length, the Command Phrase is accepted as-is and is by default assumed to be invalid. Legal phrases don't exceed this length.
-* Once the user presses Enter key (or as was previously mentioned the Command Phrase length violates the length constraint), the parser is invoked by calling the Invoke-GfmCmdParser function.
+* Once the user presses the Enter key (or as was previously mentioned the Command Phrase length violates the length constraint), the parser is invoked by calling the Invoke-GfmCmdParser function.
 
 ## Parsing the Command Phrase
 
