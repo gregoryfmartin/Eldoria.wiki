@@ -108,3 +108,20 @@ These general guidelines specify valid Phrase Permutations that could be used fo
 * Use (u) [Object] (Inventory Item in Inventory)
 * Equip (eq) [Object] (Inventory Item in Inventory)
 * Open (o) [Object] (Environment Object on Tile)
+
+# Technical Implementation
+
+Several attempts were made to determine the most effective method for creating a command parser that was contextually sensitive to user input. Although, at the time of writing, the responses from the parser aren't specifically user-friendly and are more direct, it demonstrates an effective first pass as to how this can/could work. This portion of the article attempts to detail how the parser works, from accepting the user input to parsing it and providing reaction mechanisms.
+
+## Accepting User Input
+
+Although at the time of writing modes haven't yet been implemented or enforced, when the program is in the ReadUserInput Mode, user input is accepted through the function Read-GfmUserCommandInput. This function serves several purposes:
+
+* Because of how the Command Window is structured, the total number of characters that can be input needs to be restricted to the width of the Command Window - 2. This constraint means that the Read-Host cmdlet isn't an option. Read-GfmUserCommandInput leverages the ReadKey function from the RawUI class to get an individual character input from the user and react to it. This function is pretty well documented in terms of the algorithm and the concessions that were necessary to make when not using Read-Host (i.e. the Backspace key doesn't work correctly when Read-Host isn't being used).
+* Qualifying key presses are recorded into a script variable UiCommandWindowCmdActual. This variable is used by the parser to hold the Command Phrase that the user has input regardless of its validity (the parser will make this decision, this function doesn't).
+    * If the phrase the user provides exceeds the allowable length, the Command Phrase is accepted as-is and is by default assumed to be invalid. Legal phrases don't exceed this length.
+* Once the user presses Enter key (or as was previously mentioned the Command Phrase length violates the length constraint), the parser is invoked by calling the Invoke-GfmCmdParser function.
+
+## Parsing the Command Phrase
+
+The Command Parser is encapsulated in the Invoke-GfmCmdParser function. The current iteration of the parser is far more simplistic than its predecessors in that it does little more than validating that the aforementioned UiCommandWindowCmdActual contains content, that it can be tokenized by using the whitespace character as the delimiter and using the total number of resulting tokens to decide how to call the appropriate function from the Command Dictionary.
