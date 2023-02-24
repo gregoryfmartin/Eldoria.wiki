@@ -10,6 +10,8 @@ Although this is a PowerShell game, there are still some requirements!
 
 Because there are a lot of factors that can be considered with modern terminal programs, especially those of theming, and for a variety of other reasons, it's not ideal to enforce a strict terminal styling. The following settings are what this program has been tested under and are in the opinion of the author the recommended settings. Of course, there's nothing enforcing any of these, so feel free to do as you please!
 
+With the addition of emoji, the font used to play the game with matters. Use of emoji is restricted to simple characters due to an inability to reliably determine if a particular font supports complex characters (i.e. those that require multiple code points combined with zero width joiners). More information on _some_ tested fonts will be included below. Note that this list isn't comprehensive due strictly to the sheer number of available fonts.
+
 ## Windows
 
 * Windows Terminal using the PowerShell terminal (NOT Windows PowerShell)
