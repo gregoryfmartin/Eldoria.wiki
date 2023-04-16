@@ -1,4 +1,4 @@
-Welcome to the wiki for the as-of-now unnamed PowerShell Console Adventure Game! This wiki contains all sorts of information relative to the program including details for both players and programmers. The module is well documented so following along with it should be easy if you're interested in reading the source code.
+Welcome to the wiki for the as-of-now unnamed PowerShell Console Adventure Game! This wiki contains all sorts of information relative to the program including details for both players and programmers. The code is well documented so following along with it should be easy if you're interested in reading the source.
 
 # System Requirements
 
@@ -23,23 +23,13 @@ With the addition of emoji, the font used to play the game with matters. Use of 
 
 ## Linux
 
-**NOTE: Audio functionality - at this point - may not work since the calls leverage the system speaker through the System.Beep API.**
-
-* This program has been tested on GNOME Terminal and Konsole
-* Color Scheme should be set to Tango Dark
-* If installed, the Font should be set to Cascadia Code. Any monospaced font should work well. Alternative fonts that have been tested are Ubuntu Mono, IBM Plex Mono, and Fira Code.
-* Font Size should be set to 12
-* Transparency effects can have an impact on the colors, but in general are safe to use.
+### CAVEAT
+Later versions of the code use functionality that isn't implemented in .NET Core on Linux, which is unfortunately crucial to the gameplay experience. Hence, Linux compatibility is broken at this time. ETA for this is unknown.
 
 ## MacOS
 
-**NOTE: Audio functionality - at this point - may not work since the calls leverage the system speaker through the System.Beep API.**
-
-* This program has been tested on Apple Terminal
-* Color Scheme should be set to Pro
-* If installed, the Font should be set to Cascadia Code. Any monospaced font should work well. Alternative fonts that have been tested are Monaco.
-* Font Size should be set to 12
-* Transparency effects can have an impact on the colors, but in general are safe to use.
+### CAVEAT
+Later versions of the code use functionality that isn't implemented in .NET Core on Mac, which is unfortunately crucial to the gameplay experience. Hence, Mac compatibility is broken at this time. ETA for this is unknown.
 
 # Starting the Game
 
@@ -48,4 +38,4 @@ With the addition of emoji, the font used to play the game with matters. Use of 
 1. Clone this repository to a local directory of your choice.
 2. Change directory to the repository location.
 3. Ensure that your Execution Policy is set to either Bypass on Unrestricted (the script is unsigned at this time).
-4. Execute the NewEngineTest.ps1 file. This pulls in the NewEngine.psm1 module and executes some basic functionality.
+4. Execute the ClassApproach.ps1 file.
