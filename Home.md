@@ -24,12 +24,12 @@ With the addition of emoji, the font used to play the game with matters. Use of 
 ## Linux
 
 ### CAVEAT
-Later versions of the code use functionality that isn't implemented in .NET Core on Linux, which is unfortunately crucial to the gameplay experience. Hence, Linux compatibility is broken at this time. ETA for this is unknown.
+Current versions of the code use functionality that isn't implemented in .NET Core on Linux, which is unfortunately crucial to the gameplay experience. Hence, Linux compatibility is broken at this time. ETA for this is unknown.
 
 ## MacOS
 
 ### CAVEAT
-Later versions of the code use functionality that isn't implemented in .NET Core on Mac, which is unfortunately crucial to the gameplay experience. Hence, Mac compatibility is broken at this time. ETA for this is unknown.
+Current versions of the code use functionality that isn't implemented in .NET Core on Mac, which is unfortunately crucial to the gameplay experience. Hence, Mac compatibility is broken at this time. ETA for this is unknown.
 
 # Starting the Game
 
@@ -38,4 +38,4 @@ Later versions of the code use functionality that isn't implemented in .NET Core
 1. Clone this repository to a local directory of your choice.
 2. Change directory to the repository location.
 3. Ensure that your Execution Policy is set to either Bypass on Unrestricted (the script is unsigned at this time).
-4. Execute the ClassApproach.ps1 file.
+4. Execute the EldoriaDev.ps1 file.
