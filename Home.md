@@ -37,5 +37,5 @@ Current versions of the code use functionality that isn't implemented in .NET Co
 
 1. Clone this repository to a local directory of your choice.
 2. Change directory to the repository location.
-3. Ensure that your Execution Policy is set to either Bypass on Unrestricted (the script is unsigned at this time).
+3. Ensure that your Execution Policy is set to either Bypass or Unrestricted (the script is unsigned at this time).
 4. Execute the EldoriaDev.ps1 file.
