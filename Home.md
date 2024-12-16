@@ -1,4 +1,4 @@
-Welcome to the wiki for the as-of-now unnamed PowerShell Console Adventure Game! This wiki contains all sorts of information relative to the program including details for both players and programmers. The code is well documented so following along with it should be easy if you're interested in reading the source.
+Welcome to the wiki for the as-of-now unnamed PowerShell Console Adventure Game (I now call this Eldoria, but it's whatever)! This wiki contains all sorts of information relative to the program including details for both players and programmers. The code is well documented so following along with it should be easy if you're interested in reading the source.
 
 # System Requirements
 
@@ -38,4 +38,4 @@ Current versions of the code use functionality that isn't implemented in .NET Co
 1. Clone this repository to a local directory of your choice.
 2. Change directory to the repository location.
 3. Ensure that your Execution Policy is set to either Bypass or Unrestricted (the script is unsigned at this time).
-4. Execute the EldoriaDev.ps1 file.
+4. Execute the EldoriaAlpha.ps1 file.
