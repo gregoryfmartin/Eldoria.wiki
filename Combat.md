@@ -51,6 +51,8 @@ The EnemyBattleEntity class is a specialization of the BattleEntity class intend
 
 ## Player
 
+Like the Enemy Battle Entity, the Player is a specialization of the BattleEntity class. Obviously, it's the Player-controlled entity and is their in-game representation. Given that purpose, quite a bit of functionality is appended here. The Player class provides their own MapTileObject inventory (this is intended to be the "item" inventory), a BattleAction inventory (holds all of the possible BattleActions that the Player could equip), current gold, a target-of filter for item use, and methods for moving around in the current Map (these methods in particular likely shouldn't be here, but I'm not willing to move them at this point).
+
 ## Battle Actions and Not-Math Math
 
 Before I continue any further, be forewarned that I'm not a mathematician, like at all. I don't claim that anything I've done here is mathematically sound. They're more like intuitions from an ill-equipped mind.
@@ -118,5 +120,16 @@ This is likely not the most elegant process for handling this state, but the cod
 
 ## Battles and Maps
 
-### Regions
+Entry into the battle system occurs from Maps, specifically MapTiles. Individual MapTile instances can declare their intention to permit battle on them, and if so, what the frequency of an encounter occurring on them is. Because of how Eldoria functions, each time the Player moves between MapTiles, if the target MapTile permits battle, a random number between 0.0 and 1.0 is generated. If this number is greater than the defined EncounterRate, the following occurs (this is defined in the MapTile's BattleStep method):
+
+1. The CurrentEnemy holder is redefined to a an instance of an enemy that's valid within the region defined in the MapTile. The exact mechanism for doing this will be described in detail after this summary.
+2. The BufferManager is instructed to grab the current buffer contents and store them in the A slot.
+3. The PreviousGlobalGameState is set to the current state.
+4. The current state is set to the BattleScreen state.
+
+This is enough to setup and trigger the Battle Manager to start a combat sequence.
+
+### Regions and Random Enemy Instantiation
+
+Regions, more specifically "region codes", are a dual purpose mechanism. The first, although not yet completely implemented in code, is intended to serve as a geographic control for determining which kinds of Scene Images could be used in any given MapTile. They should have a relationship with adjacent tiles, perhaps in a dithering-style for intersecting regions. The second, and more relevant to the combat system, is to be a key for a Hashtable for a value that's an array of strings (this is called the BattleEncounterRegionTable). The strings in this array are required to be the names of EnemyBattleEntity specializations. They're used in the MapTile BattleStep method. PowerShell has a cmdlet called New-Object that accepts as one of the options a string that corresponds to a class name. This option is given a random string from the array in the region code key to instantiate a new random enemy each time a battle starts.
 
