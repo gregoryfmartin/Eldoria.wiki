@@ -42,7 +42,14 @@ At the risk of being somewhat trite, Eldoria uses the entity nomenclature. This 
 
 ## Enemy Battle Entity
 
+The EnemyBattleEntity class is a specialization of the BattleEntity class intended to be used for entities that would be computer-controlled in combat situations. They provide the following additions to the base class:
 
+* Image; This is an instance of the EnemyEntityImage class. The concept of these "images" are covered in the TUI section so they won't be covered again here, but this is the "image" that's used in the Enemy Image Window in the Battle Screen.
+* SpoilsGold; How much gold, if any, is given to the Player when they win a battle.
+* SpoilsItems; A collection of MapTileObjects that are given to the Player when they win a battle. This can be empty.
+* A default ScriptBlock assigned to the SpoilsEffect member. It notifies the Battle Status Message Window of the spoils and actually adds the gold/items, if applicable, to the Player's gold/inventory respectively.
+
+## Player
 
 ## Battle Actions and Not-Math Math
 
