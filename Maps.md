@@ -9,4 +9,7 @@ MapTiles are composed of the following:
 * BackgroundImage; This is a SceneImage instance that will be displayed in the Scene Image Window in the Navigator. The nature of SceneImage is described in the Not-TUI article.
 * ObjectListing; A Linked List of MapTileObject instances. A MapTile is not required to have these, but any tile that wishes to garner Player interaction outside of battle will require there be at least one and an appropriate response to a Command Phrase. These are facilitated via Target Of Filters.
 * Exits - An array of Booleans that dictate the possibility of a Player being able to exit the tile in any of the four Cardinal directions. 0 is north, 1 is east, 2 is south, and 3 is west.
+* BattleAllowed - A Boolean flag stating if the combat system is allowed to engage on this tile or not.
+* EncounterRate - The chance of a battle encounter occurring on this tile between 0.0 and 1.0 (very rarely, if ever, should this value be set to 1.0 unless you want to piss off the Player).
+* RegionCode - An unsigned number indicating both topology and a value to the combat system as to which kinds of enemies can be randomly encountered on this tile.
 
