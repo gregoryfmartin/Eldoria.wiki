@@ -5,6 +5,7 @@ Welcome to the wiki for the as-of-now unnamed PowerShell Console Adventure Game 
 Although this is a PowerShell game, there are still some requirements!
 
 * PowerShell Core 7.3.0 or greater (.NET 6.0 or greater)
+* Windows Terminal (1.21.X or greater)
 
 # Playing Experience
 
