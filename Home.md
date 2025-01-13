@@ -7,6 +7,15 @@ Although this is a PowerShell game, there are still some requirements!
 * PowerShell Core 7.3.0 or greater (.NET 6.0 or greater)
 * Windows Terminal (1.21.X or greater)
 
+This should be a no-brainer, but Eldoria has been tested successfully on the following versions of Windows, both x64 and ARM (where applicable):
+
+* Windows 10 Home
+* Windows 10 Professional
+* Windows 10 Enterprise (IoT)
+* Windows 11 Home
+* Windows 11 Professional
+* Windows Server 2019/2022/2025
+
 # Playing Experience
 
 Because there are a lot of factors that can be considered with modern terminal programs, especially those of theming, and for a variety of other reasons, it's not ideal to enforce a strict terminal styling. The following settings are what this program has been tested under and are in the opinion of the author the recommended settings. Of course, there's nothing enforcing any of these, so feel free to do as you please!
